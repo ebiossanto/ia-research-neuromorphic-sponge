@@ -52,7 +52,7 @@
 | DEV-03 | Especificação do firmware/script de estímulo (limites de corrente/carga, logs, shutdown) | Repositório de código + spec | M1 | ✅ |
 | DEV-04 | Schema de dados e pipeline de hashes (campos da §8.9 do protocolo; HDF5/NWB + JSON sidecar) | Módulo Python `anf_data` com testes | M1 | ✅ |
 | DEV-05 | **Simulador** dos modelos concorrentes (resistor, RC, RC+deriva, térmico, memristor 1 estado, 2 estados, barreira) | `anf_sim` + figuras de curvas sintéticas | M1–M2 | ✅ |
-| DEV-06 | Pipeline de análise estatística (ajuste, CV por célula/lote, comparação de modelos, IC) | `anf_analysis` reproduzível sobre dados sintéticos | M2 | ✅ |
+| DEV-06 | Pipeline de análise estatística (ajuste, modelo misto com lote/célula aleatórios, teste de permutação por célula, CV, comparação de modelos, IC) — ver P-08 | `anf_analysis` reproduzível sobre dados sintéticos | M2 | ✅ |
 | DEV-07 | Adicionar modelo com **barreira/bloqueio** (retenção finita) aos concorrentes (ver revisão §3.7) | Implementação em `anf_sim` | M2 | ✅ |
 | DEV-08 | CAD da célula: geometria, vedação, bandeja secundária, versão para interface simples e para gelificada | Arquivos STEP/STL + manual de montagem | M1–M4 | ✅ |
 | DEV-09 | Extração de motivos topológicos reduzidos do FlyWire (graus, modularidade, caminhos curtos de lobos ópticos) | Dataset + figura + notas | M5 | ✅ |
@@ -105,7 +105,7 @@
 
 ## 8. Relação com o protocolo (ver `04-protocolo-celula-anf-1.md`)
 
-O protocolo define **o que medir e quando parar**; este documento define **o que construir e em que ordem**. Conflitos são resolvidos a favor do protocolo — exceto quando a segurança ou a reprodutibilidade estiverem em jogo, caso em que o registro de decisões é atualizado antes.
+O protocolo define **o que medir e quando parar**; o plano experimental ANF1-EXP-01 (doc 05) define **a cadeia executável de fases 0–8** com controles, critérios de aprovação e interrupção por fase; este documento define **o que construir e em que ordem**. Conflitos são resolvidos a favor do protocolo — exceto quando a segurança ou a reprodutibilidade estiverem em jogo, caso em que o registro de decisões é atualizado antes.
 
 ---
 
