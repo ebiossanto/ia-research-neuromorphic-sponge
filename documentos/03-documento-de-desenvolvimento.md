@@ -52,12 +52,13 @@
 | DEV-03 | Especificação do firmware/script de estímulo (limites de corrente/carga, logs, shutdown) | Repositório de código + spec | M1 | ✅ |
 | DEV-04 | Schema de dados e pipeline de hashes (campos da §8.9 do protocolo; HDF5/NWB + JSON sidecar) | Módulo Python `anf_data` com testes | M1 | ✅ |
 | DEV-05 | **Simulador** dos modelos concorrentes (resistor, RC, RC+deriva, térmico, memristor 1 estado, 2 estados, barreira) | `anf_sim` + figuras de curvas sintéticas | M1–M2 | ✅ |
-| DEV-06 | Pipeline de análise estatística (ajuste, modelo misto com lote/célula aleatórios, teste de permutação por célula, CV, comparação de modelos, IC) — ver P-08 | `anf_analysis` reproduzível sobre dados sintéticos | M2 | ✅ |
+| DEV-06 | Pipeline de análise estatística conforme doc 06 (ANF1-STAT-01): modelo misto com lote/célula aleatórios, TOST, Holm/BH, intervalos exatos de falha, simulação de poder — ver P-08/P-09 | `anf_analysis` reproduzível sobre dados sintéticos | M2 | ✅ |
 | DEV-07 | Adicionar modelo com **barreira/bloqueio** (retenção finita) aos concorrentes (ver revisão §3.7) | Implementação em `anf_sim` | M2 | ✅ |
 | DEV-08 | CAD da célula: geometria, vedação, bandeja secundária, versão para interface simples e para gelificada | Arquivos STEP/STL + manual de montagem | M1–M4 | ✅ |
 | DEV-09 | Extração de motivos topológicos reduzidos do FlyWire (graus, modularidade, caminhos curtos de lobos ópticos) | Dataset + figura + notas | M5 | ✅ |
 | DEV-10 | Protocolo da tarefa temporal da rede 4×4 + controles | Pré-registro do experimento de rede | M5 | ✅ |
 | DEV-11 | Política de PI e licença de dados (P-02/P-03) | Nota decidida no registro de decisões | M1 | ✅ |
+| DEV-12 | Script de simulação de poder do modelo misto + reestimativa amostral cega (doc 06 §13, N-12/N-13) | `anf_power` com curva poder × n e regra de decisão pré-especificada | M1 (após piloto) | ✅ |
 
 ## 4. Métricas de engenharia a definir (hoje vazias — preencher em M5)
 

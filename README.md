@@ -54,6 +54,7 @@ O protocolo físico envolve eletrólitos, potenciais acima da janela de estabili
 │   ├── 03-documento-de-desenvolvimento.md ← roadmap técnico e backlog
 │   ├── 04-protocolo-celula-anf-1.md       ← protocolo experimental (versão de trabalho)
 │   ├── 05-plano-experimental-anf1-exp-01.md ← plano executável por fases + notas de revisão
+│   ├── 06-criterios-estatisticos-anf-1.md  ← critérios estatísticos, δ, TOST, modelo misto
 │   └── originais/                         ← fonte histórica (DOCX + PDF)
 └── .gitignore
 ```
