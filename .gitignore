@@ -1,0 +1,19 @@
+# Dados brutos de experimentos (nunca versionar; registrar apenas hashes)
+dados/brutos/
+*.h5
+*.hdf5
+*.nwb
+
+# Artefatos de análise
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+resultados/figuras/
+
+# Sistema e editores
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*.docx
+~$*.pdf
