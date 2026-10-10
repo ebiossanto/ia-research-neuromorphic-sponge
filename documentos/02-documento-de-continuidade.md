@@ -51,6 +51,7 @@
 | 1.0 | 10/10/2026 | Priorizar interface simples antes de dispersa | Isola mecanismo e reduz heterogeneidade |
 | 1.0 | 10/10/2026 | Organizar o trabalho neste repositório (privado) com revisão crítica | Dar continuidade auditável e permitir colaboração futura |
 | 1.0 | 10/10/2026 | Corrigir nome do repositório para `neuromorphic` (inglês, sem erro de digitação) e visibilidade privada | Alcance técnico e privacidade até decisão de divulgação |
+| 1.1 | 10/10/2026 | Incorporar ao protocolo em Markdown: tabelas VI-01…VI-14 e VD-01…VD-20, grupos G0–G12, mapa hipóteses × controles e variável primária ΔG_ret (60 s) | Separa explícita entre manipulação, resposta, constante e controle; reduz interpretação prematura de efeitos térmicos/capacitivos como memória |
 
 ## 5. Pendências abertas (backlog de continuidade)
 
@@ -61,7 +62,7 @@
 | P-03 | Decidir licença de dados (CC-BY 4.0 sugerido) e formato de dados | P2 | Compartilhamento | Adotar HDF5/NWB + sidecar JSON de metadados |
 | P-04 | Estimar orçamento e fornecedores da bancada (F0–F2) | P1 | Início da F0 | Lista de materiais no doc de desenvolvimento (DEV-01) |
 | P-05 | Avaliação de risco químico/elétrico formal + nome do responsável técnico | P1 | Qualquer ensaio | Modelo padrão de LAB; sem este item, **nenhum ensaio é autorizado** |
-| P-06 | Revisar o DOCX para v1.1 incorporando R-01…R-08 da análise | P2 | — | Publicar v1.1 do plano em DOCX/PDF ao fim do M1 |
+| P-06 | Revisar o DOCX para v1.1 incorporando R-01…R-08 da análise **e o adendo v1.1-rascunho do protocolo (tabelas VI/VD, grupos G0–G12, mapa H×controles, variável primária ΔG_ret)** | P2 | — | Publicar v1.1 do plano em DOCX/PDF ao fim do M1 |
 
 ## 6. Gargalo crítico atual
 
