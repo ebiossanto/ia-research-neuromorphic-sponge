@@ -256,7 +256,7 @@ Um resultado **não** receberá certificado com base em um único lote. Mínimo 
 | $R_{\mathrm{reset}}$ mínimo | 0,80 | Após piloto |
 | Endurance | 80% da janela; falha < 5% (unidade a definir — N-10) | Após piloto |
 | $N$ de ciclos-alvo | *a definir* | Após piloto |
-| Transformação primária ($\Delta G_{\mathrm{ret}}$ ou $\ln$-razão) | *a definir* | Antes do confirmatório (§3) |
+| Transformação primária ($\Delta G_{\mathrm{ret}}$ ou $\ln$-razão) | **RESOLVIDA (10/10/2026, doc 07):** log-razão $\ln(G_{60\,\mathrm{s}}/G_{\mathrm{base}})$, reportada em %ΔG | ✅ Congelado (ver N-16 para a tradução de δ) |
 | Condições de armazenamento das 24 h | *a definir* | Antes do confirmatório (N-03 do doc 05) |
 | Tamanho amostral final + taxa de perda | 15 células = mínimo organizacional | Por simulação no piloto (§13) |
 | Modelo de $p_{\mathrm{falha}}$ (transição vs célula) | *a definir* | Antes do cálculo de poder (N-10) |

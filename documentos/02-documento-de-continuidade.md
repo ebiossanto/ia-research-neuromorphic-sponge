@@ -54,6 +54,7 @@
 | 1.1 | 10/10/2026 | Incorporar ao protocolo em Markdown: tabelas VI-01…VI-14 e VD-01…VD-20, grupos G0–G12, mapa hipóteses × controles e variável primária ΔG_ret (60 s) | Separa explícita entre manipulação, resposta, constante e controle; reduz interpretação prematura de efeitos térmicos/capacitivos como memória |
 | 1.2 | 10/10/2026 | Adotar o plano experimental ANF1-EXP-01 (doc 05) como cadeia executável de fases 0–8, com mapa de integração ao protocolo e notas de revisão N-01…N-08 | Converte tabelas estáticas em sequência de decisões com controles, critérios de aprovação e regras de interrupção por fase |
 | 1.3 | 10/10/2026 | Adotar os critérios estatísticos ANF1-STAT-01 (doc 06): célula como unidade experimental, modelo misto, δ como limiar de relevância prática, TOST para leitura, Holm/BH para multiplicidade, replicação em 3 lotes | A decisão passa a exigir significância, relevância prática e reprodução simultaneamente; p < 0,05 isolado não certifica nada |
+| 1.4 | 10/10/2026 | Adotar o plano de análise ANF1-STAT-02 (doc 07): piloto de 45 células (3 lotes × 5 condições × 3 células), desfecho primário em log-razão, contraste primário G3-P4 vs G3-S, escala de evidência em 4 categorias | Primeiro documento que toma decisões em vez de listar pendências; separa piloto de confirmação com critério de viabilidade e caminho de simulação |
 
 ## 5. Pendências abertas (backlog de continuidade)
 
@@ -68,6 +69,7 @@
 | P-07 | Definir operacionalmente τ (Fase 5) e as condições de armazenamento de longo prazo (medição de 24 h) — ver notas N-02/N-03 do doc 05 | P1 | Congelamento do confirmatório | Definir τ no piloto (sugestão: tempo para ΔG_ret cair a 50% do inicial) e congelar |
 | P-08 | ~~Especificar o modelo estatístico da análise primária e o contraste primário~~ **RESOLVIDA em 10/10/2026** — doc 06 (ANF1-STAT-01) define modelo misto, contraste primário G3-escrita vs sham, Holm/BH, TOST | P1 | — | ✅ Resolvido (doc 06) |
 | P-09 | Resolver as notas estatísticas N-09…N-15 do doc 06 (unidade de p_falha, definição explícita de δ_G, reestimativa amostral cega, árvore de decisão de poder) | P1 | Cálculo de poder e congelamento | §20 do doc 06; N-10 tem consequência direta no tamanho amostral |
+| P-10 | Resolver as notas N-16…N-21 do doc 07 (tradução da escala de δ para log-razão; harmonizar §16 e §23; incorporar piloto de 45 células ao DOCX v1.1; congelar condição primária P4; TOST no piloto; nomear os dois shams) | P1 | Congelamento do confirmatório | §26 do doc 07; N-16 é bloqueador do congelamento de δ |
 
 ## 6. Gargalo crítico atual
 
